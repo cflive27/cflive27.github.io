@@ -15,9 +15,13 @@ Site: https://cflive27.github.io
 - Malak Mohamed
 - Shaimaa Adel
 - Ahmed Mohamed
-- Fetna Kamel
-- Ahmed Mohamed El Khayari
-- Ahmed Samir Abu El Magd
+- Fatma Kamel
+- Ahmed Mohamed El-Khiary
+- Ahmed Samir Abu El-Magd
+- Hussein Bibo
+- Mohamed Mansour Demis
+- Ahmed Fathy
+- Mohamed El Haddadi
 
 ## Follow us
 
